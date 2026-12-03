@@ -48,3 +48,12 @@ Finally in the terminal run the following command:
 ```bash
 pip install pimoroni-pico-stubs --target ./typings --no-user
 ```
+
+### Pimoroni Yukon
+
+Stubs for the `pimoroni_yukon` library are included, covering the `Yukon` class, the slot constants,
+the module drivers under `pimoroni_yukon.modules` and the devices under `pimoroni_yukon.devices`.
+
+Unlike the other modules here, that library is not built into the firmware. It is copied onto the
+board's filesystem, where you can read its source. The library itself is in the
+[Yukon repository](https://github.com/pimoroni/yukon).
